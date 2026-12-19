@@ -1,0 +1,13 @@
+KumbhStay ke 3 APK banane ke liye:
+
+1. Is ZIP ko extract karke poora folder GitHub repository me upload karein.
+2. GitHub repository kholein > Actions tab.
+3. “KumbhStay Full Platform Build” workflow select karein.
+4. “Run workflow” dabayein.
+5. Android Apps ke Customer, HotelOwner aur Company jobs complete hone dein.
+6. Har Android job ke neeche Artifacts me APK download milega:
+   - KumbhStay-Customer-debug-apk
+   - KumbhStay-HotelOwner-debug-apk
+   - KumbhStay-Company-debug-apk
+
+Note: Teeno apps ke application ID alag kiye gaye hain, isliye ek phone par teeno install ho sakte hain. Ye debug APKs testing ke liye hain; Play Store release ke liye signed release build alag se banana hoga.
